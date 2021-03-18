@@ -21,7 +21,29 @@ Links
 
 * https://github.com/lsst-dm/observing_monitor
 * https://confluence.lsstcorp.org/pages/viewpage.action?spaceKey=~emorganson&title=File+Transfer+and+Ingest+Pages
+* https://confluence.lsstcorp.org/display/DM/Data+Transfer+to+the+LDF
 * https://dmtn-154.lsst.io/
+
+2020/03/18 Meeting
+------------------------------------
+
+The information sources required for the data monitor are:
+
+  - Primary source: 
+    - DBB Endpoint Manager DB (ingestion information and file details)
+  - Additional sources:
+    - Copy of EFD at NCSA 
+    - DBB Handoff Manager DB (has some file transfer info)
+
+More questions to answer:
+
+  - Does the EFD have information about file transfers to NCSA/USDF?
+  - What is the fidelity/lag of the EFD copy? 
+  - How do you query the EFD?
+  
+Action items:
+
+  - Find a k8s cluster with network access to the DBB Endpoint Manager DB and deploy the data monitor to demonstrate existing functionality.
 
 2020/03/16 Meeting
 ------------------------------------
